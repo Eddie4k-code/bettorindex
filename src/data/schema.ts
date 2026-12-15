@@ -56,7 +56,8 @@ export function buildHomepageSchema(site: string | URL = import.meta.env.SITE, b
           '@type': 'Offer',
           price: '0',
           priceCurrency: 'USD',
-          description: 'Free download with optional in-app Premium subscription',
+          description:
+            'Free App Store download. BettorIndex Premium is a weekly or monthly subscription required for the research.',
         },
       },
       {

@@ -1,7 +1,7 @@
 export const SITE_NAME = 'BettorIndex';
 
 export const DEFAULT_DESCRIPTION =
-  'Research NBA, MLB, and NFL player props and game lines with trends, leans, and best odds. Game lines use Trend Favors, Supports, Mixed Signals, or No Clear Trend. Available on iOS — Android coming soon. Decision aid, not a sportsbook.';
+  'Research NBA, MLB, NFL, and college football on iPhone. Tonight’s props ranked on recent form and price, hit rates and every book’s number, same-book parlays, and the record on each game line. A research tool, not a sportsbook.';
 
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/bettorindex/id6761634595';
 

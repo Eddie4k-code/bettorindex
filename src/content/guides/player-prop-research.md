@@ -1,46 +1,35 @@
 ---
 title: "How to Research Player Props Before You Bet"
-description: "Learn how to research NBA, MLB, and NFL player props with trends, leans, hit rates, and best odds — a decision-aid workflow, not picks."
+description: "What BettorIndex shows on a player prop: recent hit rates, home and away, the game log, every book's price, and injuries that matter for that prop."
 publishDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-14
 keywords: [player props, sports betting research, prop betting analysis, NBA props, MLB props, NFL props]
 ---
 
-BettorIndex helps you research player Over/Under props by combining weighted hit-rate trends with the best available line and price on one card. It is a sports betting research tool — not a picks service or odds board.
+Open a prop in BettorIndex and you get the recent record and the price, on one screen. It is research. It is not a pick.
 
-## What should you check first on a prop card?
+## What is on the prop?
 
-Start with the **Over/Under lean** and the **best line and price** for that leaned side. BettorIndex compares weighted recent hit rates to implied odds from tracked books (BetMGM, DraftKings, FanDuel, and Fanatics) to surface a lean and Market Read.
+- Hit rates for the recent windows
+- Home and away clears, with tonight's venue marked
+- The game log for that line
+- The price at every book that posted the prop
+- Whether that book's number got better or worse
+- Injuries that matter for this prop, when we have a report
 
-## How does BettorIndex score player props?
+NBA and MLB use the last 10, 30, and 60 games. NFL and college football use the last 3, 6, and 10.
 
-Props use a **trend + price** model:
+## Where do props start?
 
-1. **Pick side** — weighted over/under hit rates at the best shopping line (minimum line for Over, maximum line for Under)
-2. **Strength** — edge thresholds combined with value vs implied odds
-3. **Market Read** — Opportunity, Worth Watching, or Potential Pass based on trend and price alignment
+Home is Hot Trends for the sport you pick. Overs and unders are ranked on recent form and price. The card shows the player, the line, the recent hit rate, and the featured book's number. Open it for the rest.
 
-When books post different **lines** on the same prop, the card shows a **Split Market** range (min ↔ max line). That range is informational and does not change lean direction.
+Search is the other way in. Type a player, open their upcoming props, and both sides already show a hit rate and a price.
 
-## What else is on a prop research card?
+## Which books?
 
-Every prop card includes the same sections across NBA, MLB, and NFL:
+A prop lists every book that posted that number. Named books include DraftKings, FanDuel, BetMGM, Caesars, BetRivers, Fanatics, ESPN BET, Hard Rock Bet, and Bovada. A market will not always have all of them.
 
-- **Hit rates** for the leaned side across recent windows
-- **Home/away clears** for context
-- **Relevant injuries** tied to the player or matchup
-- **Market Read** with a short explanation
+## Where to go next
 
-## How do you use Market Read?
-
-Market Read is a readiness signal for prop research only:
-
-- **Opportunity** — trend and price both look favorable
-- **Worth Watching** — a lean exists, but trend and price are not strong enough yet
-- **Potential Pass** — no strong lean, or price does not support action
-
-Game Lines use Trend Favors, Trend Supports, Mixed Signals, or No Clear Trend instead — Market Read does not apply there.
-
-## Where can you see prop card sections on the site?
-
-Browse the [prop market card anatomy](/#prop-markets) on the homepage or read the [sports betting research FAQ](/#faq).
+- [Game lines](/guides/game-line-research/)
+- [The prop screen](/#props) on the homepage

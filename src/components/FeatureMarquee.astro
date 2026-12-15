@@ -1,0 +1,71 @@
+---
+const items = [
+  'Hot Trends',
+  'Hit rates',
+  'Game log',
+  'Parlays',
+  'Game lines',
+  'Price moves',
+  'Injuries',
+];
+const loop = [...items, ...items];
+---
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    {loop.map((item) => (
+      <span class="marquee__item">{item}</span>
+    ))}
+  </div>
+</div>
+
+<style>
+  .marquee {
+    overflow: hidden;
+    border-block: 1px solid var(--border);
+    background: rgba(12, 16, 24, 0.85);
+    padding: 16px 0;
+  }
+
+  .marquee__track {
+    display: flex;
+    gap: 36px;
+    width: max-content;
+    animation: marquee 32s linear infinite;
+  }
+
+  .marquee__item {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .marquee__item::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 36px;
+    border-radius: 50%;
+    background: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee__track {
+      animation: none;
+    }
+  }
+</style>

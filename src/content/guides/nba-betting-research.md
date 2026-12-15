@@ -1,29 +1,26 @@
 ---
 title: "NBA Sports Betting Research: Props and Game Lines"
-description: "Research NBA player props and game lines with trends, leans, and best odds from BetMGM, DraftKings, FanDuel, and Fanatics on one card."
+description: "NBA props, parlays, and game lines in BettorIndex: last 10, 30, and 60, every book's price, and same-book tickets."
 publishDate: 2026-07-08
-updatedDate: 2026-07-19
+updatedDate: 2026-12-14
 keywords: [NBA betting research, NBA player props, NBA game lines, sports betting research tool]
 ---
 
-BettorIndex is a sports betting research tool for **NBA player props** and **NBA game lines** — moneyline, spread, and total markets on one research card per matchup.
+BettorIndex covers NBA player props, same-book parlays, and game lines (moneyline, spread, and total).
 
-## What can you research for NBA?
+## Props
 
-**Prop Markets** — player Over/Under props with hit rates, home/away clears, relevant injuries, and Market Read (Opportunity, Worth Watching, Potential Pass).
+Hot Trends ranks tonight's overs and unders on recent form and price. The card's recent window is the last 10. Open the prop for last 10, 30, and 60, home and away, the game log, and the price at every book that posted it.
 
-**Game Lines** — team moneyline, spread, and total research with venue and head-to-head records, trend statuses (Trend Favors, Trend Supports, Mixed Signals, or No Clear Trend), best odds, split-market ranges, and injuries for both teams.
+## Parlays
 
-## How is NBA prop research different from game lines?
+Same-book two- and three-leg tickets. Each leg shows its recent hit rate, and the card shows what $10 pays.
 
-Props use weighted hit-rate trends plus implied-odds comparison. Game lines use venue + head-to-head rates (covers for spreads, clear rates for totals). Last-N overall records on game lines are context only.
+## Game lines
 
-## Which sportsbooks does BettorIndex track for NBA?
-
-BetMGM, DraftKings, FanDuel, and Fanatics. Each card surfaces the best available line and price for the leaned side or direction — not a full odds board.
+Open a side for the venue and matchup record, or a total for each team's scoring and how often the matchup went over. Injuries for both teams show when we have a report.
 
 ## Where to start
 
-- [Player prop research guide](/guides/player-prop-research/)
-- [Game line research guide](/guides/game-line-research/)
-- [Prop card sections](/#prop-markets) and [game line sections](/#game-lines) on the homepage
+- [Player prop research](/guides/player-prop-research/)
+- [Game line research](/guides/game-line-research/)
