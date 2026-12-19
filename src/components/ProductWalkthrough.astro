@@ -1,0 +1,187 @@
+---
+import { assetUrl } from '../data/seo';
+
+const steps = [
+  {
+    id: 'tonight',
+    index: '01',
+    kicker: 'Home',
+    title: 'Tonight’s props, ranked.',
+    body: 'Pick a sport. Hot Trends is overs and unders ordered by recent form and the price. Each card shows the player, the line, the recent hit rate, and the featured book.',
+    points: [
+      'Over and under, side by side',
+      'NBA and MLB show the last 10. NFL and college football show the last 3',
+      'Open any card for the rest of the record',
+    ],
+    image: 'images/screens/hot-trends.png',
+    alt: 'Hot Trends on the home screen, with ranked prop cards and prices.',
+  },
+  {
+    id: 'props',
+    index: '02',
+    kicker: 'The prop',
+    title: 'See the hit rate. Then the price.',
+    body: 'The prop page is the recent windows, home and away, the game log, and the number at every book. Price history shows whether that book’s payout got better or worse.',
+    points: [
+      'Last 10, 30, and 60 for NBA and MLB',
+      'Last 3, 6, and 10 for NFL and college football',
+      'Injuries that matter for this prop, when we have a report',
+    ],
+    image: 'images/screens/prop-detail.png',
+    alt: 'A prop detail screen with hit rate windows and book prices.',
+  },
+  {
+    id: 'parlays',
+    index: '03',
+    kicker: 'Same book',
+    title: 'Parlays, already built.',
+    body: 'Two- and three-leg tickets from one book, for the sport you are on. Each leg keeps its recent hit rate. The card shows what $10 pays at that price.',
+    points: [
+      'Filter the list by book',
+      'Same book on every leg',
+      'Open a leg to the same prop research',
+    ],
+    image: 'images/screens/parlays.png',
+    alt: 'Same-book parlay tickets showing legs, prices, and what $10 pays.',
+  },
+  {
+    id: 'game-lines',
+    index: '04',
+    kicker: 'The side',
+    title: 'Open one side. See the record.',
+    body: 'A game is moneyline, spread, and total, with the recent record on each side. Open one side for the rest: venue and matchup on a side, or each team’s scoring and this matchup on a total, plus every book’s price.',
+    points: [
+      'Both sides of the spread stay on the game',
+      'A total shows scoring pace and how often the matchup went over',
+      'Injuries for both teams, when we have a report',
+    ],
+    image: 'images/screens/game-total.png',
+    alt: 'A totals detail screen with team scoring averages, the matchup record, and book prices.',
+  },
+];
+---
+
+<section class="section" id="research">
+  <div class="container">
+    <p class="section-label">The app</p>
+    <h2 class="section-title">From the slate to the number</h2>
+    <p class="section-subtitle">
+      Four screens. The same research you get after you download.
+    </p>
+    <div class="steps">
+      {steps.map((step) => (
+        <article class="step" id={step.id}>
+          <div class="step__copy">
+            <p class="step__index">{step.index} {step.kicker}</p>
+            <h3>{step.title}</h3>
+            <p>{step.body}</p>
+            <ul>
+              {step.points.map((point) => (
+                <li>{point}</li>
+              ))}
+            </ul>
+          </div>
+          <img src={assetUrl(step.image)} alt={step.alt} width="440" height="956" />
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .steps {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+  }
+
+  .step {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 48px;
+    align-items: center;
+  }
+
+  .step__copy {
+    grid-column: 1;
+  }
+
+  .step img {
+    grid-column: 2;
+  }
+
+  /* Phone stays 300px. Even steps put it on the left without giving it the text column. */
+  .step:nth-child(even) {
+    grid-template-columns: 300px 1fr;
+  }
+
+  .step:nth-child(even) .step__copy {
+    grid-column: 2;
+  }
+
+  .step:nth-child(even) img {
+    grid-column: 1;
+  }
+
+  .step__index {
+    margin: 0 0 10px;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .step h3 {
+    margin: 0 0 12px;
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+
+  .step p {
+    margin: 0 0 16px;
+    color: var(--muted);
+    font-size: 16px;
+  }
+
+  .step ul {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--text);
+  }
+
+  .step li {
+    margin-bottom: 8px;
+  }
+
+  .step img {
+    width: 300px;
+    max-width: 100%;
+    height: 640px;
+    object-fit: cover;
+    object-position: center 78%;
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    justify-self: center;
+  }
+
+  @media (max-width: 800px) {
+    .step,
+    .step:nth-child(even) {
+      grid-template-columns: 1fr;
+    }
+
+    .step__copy,
+    .step:nth-child(even) .step__copy,
+    .step img,
+    .step:nth-child(even) img {
+      grid-column: 1;
+    }
+
+    .step img {
+      width: min(100%, 280px);
+    }
+  }
+</style>

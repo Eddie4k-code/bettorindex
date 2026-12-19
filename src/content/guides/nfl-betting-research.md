@@ -1,33 +1,24 @@
 ---
 title: "NFL Sports Betting Research: Props and Game Lines"
-description: "Research NFL player props and game lines with trends, leans, and best odds across moneyline, spread, and total markets."
+description: "NFL and college football props, parlays, and game lines in BettorIndex, with last 3, 6, and 10 windows."
 publishDate: 2026-07-08
-updatedDate: 2026-07-19
-keywords: [NFL betting research, NFL player props, NFL game lines, football betting research]
+updatedDate: 2026-12-14
+keywords: [NFL betting research, NFL player props, NFL game lines, college football betting research]
 ---
 
-BettorIndex is a sports betting research tool for **NFL player props** and **NFL game lines**. Scan trends, leans, and best odds on one card — a decision aid, not a sportsbook or picks service.
+BettorIndex covers NFL and college football player props, same-book parlays, and game lines.
 
-## What NFL research modes are available?
+## Props
 
-**Prop Markets** research player Over/Under props with weighted hit rates, best line/price, injuries, and Market Read.
+The shorter season uses the last 3, 6, and 10 games. Hot Trends prints the last 3 on the card. Open the prop for the longer windows, home and away, the game log, and every book's price.
 
-**Game Lines** research moneyline, spread, and total matchups with venue + head-to-head signals, trend statuses (Trend Favors, Trend Supports, Mixed Signals, or No Clear Trend), opposing-side context, and injuries for both teams.
+NFL props can include injuries that matter for that prop. College football does not have that injury report in the app yet.
 
-## How does NFL total research work?
+## Parlays and game lines
 
-Totals classify into **Trend Favors Over/Under**, **Trend Supports**, **Mixed Signals**, or **No Clear Trend** based on home, away, and head-to-head clear rates — not a team pick. Cards show the best total line and juice for each direction.
+Parlays are two or three legs from one book. A game is moneyline, spread, and total. Open one side for the venue and the matchup, or a total for scoring pace and the matchup's overs.
 
-## How does NFL spread research work?
+## Where to start
 
-Spread cards compare **cover rates** at venue plus head-to-head cover history when the sample is large enough, then classify into one of four trend statuses. Last-N overall covers are shown for context but do not score the trend.
-
-## Which books are tracked?
-
-BetMGM, DraftKings, FanDuel, and Fanatics. Split Market ranges appear when books disagree on lines or prices.
-
-## Learn more
-
-- [Player prop research guide](/guides/player-prop-research/)
-- [Game line research guide](/guides/game-line-research/)
-- [How it works](/#how-it-works) on the homepage
+- [Player prop research](/guides/player-prop-research/)
+- [Game line research](/guides/game-line-research/)

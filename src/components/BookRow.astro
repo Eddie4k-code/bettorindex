@@ -1,0 +1,45 @@
+---
+import { FEATURED_BOOKS } from '../data/books';
+---
+
+<section class="section section--books" id="books">
+  <div class="container">
+    <p class="section-label">The number</p>
+    <h2 class="section-title">Every book that posted it</h2>
+    <p class="section-subtitle">
+      A prop or a side lists the price at each book on that market, not one house line.
+    </p>
+    <ul class="books">
+      {FEATURED_BOOKS.map((book) => (
+        <li>{book}</li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .section--books {
+    padding-top: 64px;
+    padding-bottom: 48px;
+  }
+
+  .books {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .books li {
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: rgba(15, 20, 29, 0.8);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+</style>

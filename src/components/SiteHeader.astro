@@ -4,15 +4,12 @@ import { assetUrl, NAV_ICON_IMAGE } from '../data/seo';
 const base = import.meta.env.BASE_URL;
 const iconUrl = assetUrl(NAV_ICON_IMAGE, base);
 const navLinks = [
-  { href: `${base}#products`, label: 'Research' },
-  { href: `${base}#prop-markets`, label: 'Player Props' },
+  { href: `${base}#tonight`, label: 'Tonight' },
+  { href: `${base}#props`, label: 'Props' },
+  { href: `${base}#parlays`, label: 'Parlays' },
   { href: `${base}#game-lines`, label: 'Game Lines' },
-  { href: `${base}#spotlight`, label: 'Spotlight' },
-  { href: `${base}#top-movers`, label: 'Top Movers' },
-  { href: `${base}guides/`, label: 'Guides' },
-  { href: `${base}#market-reads`, label: 'Market Read' },
-  { href: `${base}#how-it-works`, label: 'How It Works' },
   { href: `${base}#faq`, label: 'FAQ' },
+  { href: `${base}guides/`, label: 'Guides' },
   { href: `${base}about/`, label: 'About' },
 ];
 ---

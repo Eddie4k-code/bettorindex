@@ -15,7 +15,7 @@ const aboutSchema = {
   name: `About ${SITE_NAME}`,
   url: absoluteUrl('/about/', Astro.site, base),
   description:
-    'BettorIndex is a sports betting research tool for NBA, MLB, and NFL player props and game lines — a decision aid, not a sportsbook or picks service.',
+    'BettorIndex is a sports betting research tool for NBA, MLB, NFL, and college football — player props, parlays, and game lines. A research tool, not a sportsbook or a pick service.',
   mainEntity: {
     '@type': 'Organization',
     name: SITE_NAME,
@@ -32,7 +32,7 @@ const aboutSchema = {
 
 <BaseLayout
   title="About BettorIndex — Sports Betting Research Tool"
-  description="BettorIndex is a sports betting research tool for NBA, MLB, and NFL. Learn how we research player props and game lines — decision aid, not picks."
+  description="BettorIndex researches NBA, MLB, NFL, and college football: tonight's props, hit rates, every book's price, same-book parlays, and game lines."
   canonicalPath="/about/"
 >
   <JsonLd slot="head" data={aboutSchema} />
@@ -43,32 +43,31 @@ const aboutSchema = {
       <p class="section-label">About</p>
       <h1>About BettorIndex</h1>
       <p class="page-subtitle">
-        A sports betting research tool for NBA, MLB, and NFL — player props and game lines on one card.
+        Player props, same-book parlays, and game lines for NBA, MLB, NFL, and college football.
       </p>
 
       <section class="card">
         <h2>What is BettorIndex?</h2>
         <p>
-          BettorIndex helps you <strong>research the bet before you place it</strong>. Each card combines trends,
-          leans, and best available odds from BetMGM, DraftKings, FanDuel, and Fanatics. It is a decision aid —
-          not a sportsbook, odds board, or picks service.
+          BettorIndex is where you check a bet before you place it somewhere else. Home ranks tonight’s props
+          on recent form and price. A prop shows the hit rate, the game log, and the number at every book that
+          posted it. Parlays are same-book two- and three-leg tickets. A game shows moneyline, spread, and total,
+          and one side opens into the rest of the record.
+        </p>
+        <p>
+          It is a research tool. You cannot deposit or place a bet here, and nothing on a card is a pick.
         </p>
 
-        <h2>How do we score research?</h2>
+        <h2>What is on a card?</h2>
         <p>
-          <strong>Player props</strong> use weighted recent hit rates compared to implied odds. That feeds the
-          Market Read (Opportunity, Worth Watching, or Potential Pass) on prop cards only.
+          NBA and MLB hit rates use the last 10, 30, and 60 games. NFL and college football use the last 3, 6,
+          and 10. Home and away sit with those windows. A game side adds venue and matchup. A total adds each
+          team’s scoring and how often the matchup went over.
         </p>
         <p>
-          <strong>Game lines</strong> use venue plus head-to-head rates when enough history exists. Moneyline uses
-          win rates, spreads use cover rates, and totals combine home, away, and head-to-head clear rates per
-          Over/Under direction. Last-N overall records are context — they do not drive the trend. Cards then
-          classify into Trend Favors, Trend Supports, Mixed Signals, or No Clear Trend based on signal agreement
-          and strength.
-        </p>
-        <p>
-          Split Market ranges (when books disagree on lines or prices) and injuries are informational context.
-          They do not change the trend status.
+          Prices come from the US books on that market, including DraftKings, FanDuel, BetMGM, Caesars,
+          BetRivers, Fanatics, ESPN BET, Hard Rock Bet, and Bovada. The list on a prop or a side is whichever
+          of them posted the number.
         </p>
 
         <h2>Who built BettorIndex?</h2>

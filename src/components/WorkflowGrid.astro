@@ -1,0 +1,59 @@
+---
+const items = [
+  {
+    title: 'Ranked for tonight',
+    body: 'Home is a short list, not every prop in the league. Overs and unders are ordered by recent form and the price.',
+  },
+  {
+    title: 'The windows on the card',
+    body: 'NBA and MLB keep last 10, 30, and 60. NFL and college football keep last 3, 6, and 10. Home and away sit under that.',
+  },
+  {
+    title: 'One player, this week',
+    body: 'Search a name and open their upcoming props. Both sides show a hit rate and a price before you go into the detail.',
+  },
+  {
+    title: 'The record on the side',
+    body: 'Moneyline and spread carry the recent record, the venue, and the matchup. A total carries scoring averages and how often the matchup went over.',
+  },
+];
+---
+
+<section class="section section--surface" id="workflow">
+  <div class="container">
+    <p class="section-label">In one place</p>
+    <h2 class="section-title">What you can check</h2>
+    <div class="grid">
+      {items.map((item) => (
+        <article class="card">
+          <h3>{item.title}</h3>
+          <p>{item.body}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+  }
+
+  .card p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  @media (max-width: 700px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
